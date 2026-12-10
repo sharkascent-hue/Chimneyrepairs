@@ -511,3 +511,24 @@ footer{background:var(--dark-deep);color:#fff;padding:76px 0 22px;font-size:.94r
   .cookie div{gap:6px}
   .cookie div .btn{min-height:36px;padding:0 12px;font-size:.82rem}
 }
+
+/* Form fixes: +353 joins its box as one piece; every box the same height; same select look on iPhone and Android */
+.form.qf input,.form.qf select{height:50px}
+.form.qf .tel .cc{border:1.5px solid #e1e5ea;border-right:0;border-radius:12px 0 0 12px;background:#e9ecf1}
+.form.qf .tel input{border-radius:0 12px 12px 0;border-left:1.5px solid #e1e5ea;flex:1}
+.form.qf .tel:focus-within .cc{border-color:var(--accent-base)}
+.form.qf select{-webkit-appearance:none;appearance:none;padding-right:36px;line-height:1.2;color:#14161a;
+  background:#f4f6f9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2314161a' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center}
+/* Phones: bring the form up close to the heading */
+@media (max-width:600px){
+  .form.qf input,.form.qf select{height:46px}
+  .hero{padding-top:94px;padding-bottom:36px}
+  .lhero{padding-top:94px}
+  .hero .wrap{gap:18px}
+  .hero .eyebrow{margin-bottom:10px;font-size:.66rem}
+  .hero h1{font-size:2.05rem;margin-bottom:10px}
+  .lhero h1{font-size:1.9rem}
+  .hero .lead{font-size:.98rem;line-height:1.5}
+  .hero-call,.hero-ticks{display:none}
+  .lhero .crumbs{margin-bottom:8px;font-size:.8rem}
+}
