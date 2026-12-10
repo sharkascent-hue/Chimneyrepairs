@@ -483,5 +483,31 @@ footer{background:var(--dark-deep);color:#fff;padding:76px 0 22px;font-size:.94r
   .qd,.qd::backdrop,.qtab,.mbar{transition:none}
   *{transition-duration:.01ms!important}
 }
-/* phones: one field per row so the +353 number and the service list are never cut off */
-@media (max-width:520px){.form{grid-template-columns:1fr}}
+
+/* Quote form, RightChoice style: coloured header strip with badge, small uppercase labels, paired fields */
+.form.qf{display:block;padding:0;overflow:hidden;border-radius:24px;background:#fff}
+.qf-head{position:relative;background:radial-gradient(120% 140% at 100% 0,var(--accent-dark),transparent 60%),var(--accent-base);color:#fff;padding:20px 24px 18px}
+.qf-head::after{content:"";position:absolute;left:30px;bottom:-12px;width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-top:13px solid var(--accent-base)}
+.qf-badge{display:inline-block;background:#ffc23a;color:#1c1406;border-radius:7px;padding:6px 12px;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+.form.qf .form-title{color:#fff;font-size:1.65rem;margin:0}
+.qf-body{display:grid;grid-template-columns:1fr 1.15fr;gap:14px 14px;padding:26px 24px 22px}
+.form.qf label{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#2a2f37;gap:7px}
+.form.qf input,.form.qf select,.form.qf textarea{font-size:16px;padding:12px 14px;border-radius:12px;background:#f4f6f9;border:1.5px solid #e1e5ea;letter-spacing:0;text-transform:none;font-weight:500}
+.form.qf textarea{height:84px;min-height:0}
+.form.qf .tel .cc{font-size:16px;padding:0 11px}
+.form.qf .btn{margin-top:4px}
+@media (max-width:520px){
+  .qf-head{padding:18px 18px 16px}
+  .qf-head::after{left:22px}
+  .qf-badge{font-size:.64rem;letter-spacing:.1em;padding:5px 10px}
+  .form.qf .form-title{font-size:1.45rem}
+  .qf-body{grid-template-columns:1fr 1.5fr;gap:12px 10px;padding:22px 16px 18px}
+  .form.qf label{font-size:.66rem;letter-spacing:.08em}
+  .form.qf input,.form.qf select,.form.qf textarea{padding:11px 11px}
+  .form.qf .tel .cc{padding:0 7px;font-size:15px}
+  .form.qf .tel input{padding-left:9px;padding-right:6px}
+  .form.qf textarea{height:72px}
+  .cookie{grid-template-columns:1fr auto;align-items:center;padding:10px 10px 10px 14px;font-size:.8rem;gap:8px;border-radius:14px}
+  .cookie div{gap:6px}
+  .cookie div .btn{min-height:36px;padding:0 12px;font-size:.82rem}
+}
